@@ -1,0 +1,3 @@
+add_executable(test_controller_mock test_controller_mock.cpp)
+target_link_libraries(test_controller_mock PRIVATE raycore)
+add_test(NAME test_controller_mock COMMAND test_controller_mock)

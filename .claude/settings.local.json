@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake:*)",
+      "Bash(../github/vcpkg/vcpkg list:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
