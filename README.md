@@ -54,7 +54,7 @@ cd d:\work\xray_service
 
 ## Configuration
 
-Edit `config/example_devices.json` to configure devices:
+ Edit `config/serial_devices.json` to configure devices:
 
 ```json
 {

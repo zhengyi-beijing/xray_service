@@ -19,6 +19,11 @@ endif()
 add_executable(ray_server ray_source_server.cpp)
 target_link_libraries(ray_server PRIVATE raycore CAF::core CAF::io nlohmann_json::nlohmann_json spdlog::spdlog)
 
+# gRPC server build
+add_executable(ray_server_grpc src/grpc/grpc_server_main.cpp src/grpc/device_service_impl.cpp)
+target_include_directories(ray_server_grpc PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(ray_server_grpc PRIVATE raycore xray::proto protobuf::libprotobuf gRPC::grpc++ spdlog::spdlog nlohmann_json::nlohmann_json)
+
 add_executable(ray_client ray_client.cpp)
 target_link_libraries(ray_client PRIVATE CAF::core CAF::io spdlog::spdlog)
 

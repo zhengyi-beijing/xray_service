@@ -48,9 +48,9 @@ int faultCode;
 ## 序列化与兼容
 协议使用 CAF 的 `inspect`（binary）自动序列化。若需要跨语言互通，需定义兼容的消息编码（例如 JSON over TCP）。
 
-4. config/example_devices.json
+4. config/serial_devices.json
 
-保存为 config/example_devices.json：
+保存为 config/serial_devices.json：
 {
   "dev0": "/dev/ttyUSB0",
   "dev1": "/dev/ttyUSB1"

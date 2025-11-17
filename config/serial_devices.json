@@ -1,0 +1,34 @@
+{
+  "devices": [
+    {
+      "id": "dev0",
+      "type": "mock",
+      "port": "mock",
+      "baudrate": 115200,
+      "parity": "none",
+      "stop_bits": 1,
+      "flow_control": "none",
+      "description": "Simulator device 0"
+    },
+    {
+      "id": "dev1",
+      "type": "mock",
+      "port": "mock",
+      "baudrate": 115200,
+      "parity": "none",
+      "stop_bits": 1,
+      "flow_control": "none",
+      "description": "Simulator device 1"
+    },
+    {
+      "id": "dev2",
+      "type": "serial",
+      "port": "COM1",
+      "baudrate": 9600,
+      "parity": "none",
+      "stop_bits": 1,
+      "flow_control": "none",
+      "description": "Physical serial device"
+    }
+  ]
+}
